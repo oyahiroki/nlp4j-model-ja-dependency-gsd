@@ -33,3 +33,4 @@ replay_pid*
 *.iml
 .vscode/
 .DS_Store
+/docs
