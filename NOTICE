@@ -1,0 +1,19 @@
+NLP4J Japanese GSD dependency models
+Code and scripts: Apache License 2.0 (LICENSE).
+Bundled model weights: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/ (LICENSE-CC-BY-SA-4.0.txt).
+
+The two .bin files were generated for NLP4J using Apache OpenNLP 3.0.1
+(https://opennlp.apache.org/) from the training split of UD Japanese-GSD.
+Source and change history:
+https://github.com/UniversalDependencies/UD_Japanese-GSD/tree/c662dc96ed5ee5ac0fc8b5e44261557e431f50e6
+The source treebank is licensed under CC BY-SA 4.0.
+Contributors: Omura, Mai; Miyao, Yusuke; Kanayama, Hiroshi; Matsuda, Hiroshi; Wakasa, Aya; Yamashita, Kayo; Asahara, Masayuki; Tanaka, Takaaki; Murawaki, Yugo; Matsumoto, Yuji; Mori, Shinsuke; Uematsu, Sumire; McDonald, Ryan; Nivre, Joakim; Zeman, Daniel
+(Original treebank contributors: LaMontagne, Adam; Souček, Milan; Järvinen, Timo; Radici, Alessandra)
+
+The treebank builds on Google Universal Dependency Treebanks 2.0.
+Original sentences may carry separate rights. The upstream data is provided
+as is, without warranties. The corpus itself is not included.
+Transformation: maximum entropy and feedforward training on gold tokens,
+UPOS and basic dependencies, omitting non-projective training sentences.
+These are independent NLP4J models. No endorsement by Apache or UD is implied.
