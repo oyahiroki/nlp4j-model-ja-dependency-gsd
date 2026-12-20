@@ -3,8 +3,14 @@
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
-	<groupId>org.nlp4j</groupId>
+	<!-- PARENT -->
+	<parent>
+		<groupId>org.nlp4j</groupId>
+		<artifactId>nlp4j</artifactId>
+		<version>1.4.0.0</version>
+	</parent>
 	<artifactId>nlp4j-model-ja-dependency-gsd</artifactId>
+	<!-- 2026-12-20 0.1.0.0 -->
 	<version>0.1.0.0</version>
 	<name>NLP4J Japanese GSD dependency models</name>
 	<description>Feedforward and maximum entropy dependency parsers trained on
